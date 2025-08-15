@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COLONIA LIMPIA, FAMILIAS FELICES</title>
+</head>
+<body style="margin: 0; font-family: Arial, sans-serif; margin-top: 100px; font-size: 1em;">
+
+
+<!-- Barra fija superior -->
+<div style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: #000000e5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2%;
+    box-sizing: border-box;
+    z-index: 1000;
+">
+    <h1 style="color: white; font-size: 3em; white-space: nowrap;">COLONIA LIMPIA, FAMILIAS FELICES</h1>
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: flex-end;">
+        <a href="index.html" style="text-decoration: none;">
+        <div class="active" style="
+            padding: 10px 20px; display: flex; align-items: center; justify-content: center;
+            white-space: nowrap; cursor: pointer; border: 2px solid white; border-radius: 5px; transition: border 0.2s ease;">
+            <h1 style="color: white; font-size: 2em; margin: 0;">INICIO</h1>
+        </div>
+        </a>
+        <a href="sobrenosotros.html" style="text-decoration: none;">
+    <div style="
+        padding: 10px 20px; display: flex; align-items: center; justify-content: center;
+        white-space: nowrap; cursor: pointer; border: 2px solid transparent; border-radius: 5px; transition: border 0.2s ease;">
+        <h1 style="color: white; font-size: 2em; margin: 0;">SOBRE NOSOTROS</h1>
+    </div>
+</a>
+<a href="blog.html" style="text-decoration: none;">
+        <div style="
+            padding: 10px 20px; display: flex; align-items: center; justify-content: center;
+            white-space: nowrap; cursor: pointer; border: 2px solid transparent; border-radius: 5px; transition: border 0.2s ease;">
+            <h1 style="color: white; font-size: 2em; margin: 0;">BLOG</h1>
+        </div>
+        </a>
+        <a href="index.html#contacto" style="text-decoration: none;">
+    <div style="
+        padding: 10px 20px; display: flex; align-items: center; justify-content: center;
+        white-space: nowrap; cursor: pointer; border: 2px solid transparent; border-radius: 5px; transition: border 0.2s ease;">
+        <h1 style="color: white; font-size: 2em; margin: 0;">CONTACTO</h1>
+    </div>
+</a>
+
+    </div>
+</div>
+
+<!-- Sección de contenido centrada con imagen de fondo y botón -->
+<div style="
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://www.tijuanaenlinea.com/wp-content/uploads/2025/07/desarrollo-urbano-seguridad-ciudadana-gobierno-local-2-scaled.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    min-height: 600px;
+    position: relative;
+">
+
+    <div style="max-width: 900px;">
+        <h2 style="font-size: 2.5em; margin-bottom: 20px;">DE QUÉ TRATA</h2>
+        <p style="font-size: 1.5em; line-height: 1.6;">
+            Mi proyecto se enfoca en la limpieza y recuperación de terrenos y casas abandonadas en mi colonia Villa Fontana I, 
+            los cuales se han convertido en puntos de acumulación de basura entre los vecinos cuando la basura no pasa. 
+            Estos espacios, al no ser atendidos, generan un ambiente insalubre que afecta la calidad de vida de los humanos y mascotas 
+            y contribuye a la proliferación de enfermedades y plagas.
+        </p>
+        <!-- Botón azul -->
+        <button style="
+            margin-top: 30px;
+            padding: 15px 40px;
+            font-size: 1.5em;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        " onmouseover="this.style.backgroundColor='#0056b3'" onmouseout="this.style.backgroundColor='#007BFF'">
+            COMENCEMOS
+        </button>
+    </div>
+    <!-- Filtro de opacidad -->
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #f5f5f5;
+        z-index: -1;
+    "></div>
+</div>
+
+<!-- Sección OBJETIVO-INFORMACIÓN -->
+<div style="
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: white;
+    color: #000;
+    margin-top: -20px;
+">
+    <!-- Texto a la izquierda -->
+    <div style="flex: 1; min-width: 300px; max-width: 1000px; padding-right: 20px;">
+        <h2 style="font-size: 2.5em; margin-bottom: 20px;">OBJETIVO - INFORMACIÓN</h2>
+        <p style="font-size: 1.8em; line-height: 1.6;">
+            El objetivo general de mi proyecto es fomentar la participación de mi colonia Villa Fontana I, 
+            en el cuidado y limpieza de estos espacios abandonados, por medio de campañas de concientización, 
+            jornadas comunitarias y colaboración con instituciones. Mi intención es generar un cambio positivo 
+            en el entorno en el que crecimos, fortaleciendo el compromiso social de los vecinos para mantener 
+            un ambiente saludable, ordenado y digno de vivir.
+        </p>
+    </div>
+
+    <!-- Imagen a la derecha -->
+    <div style="flex: 1; min-width: 300px; max-width: 600px;">
+        <img src="https://www.obras.cdmx.gob.mx/storage/app/uploads/public/5d4/db0/e63/5d4db0e6393b7763378137.jpg" 
+             alt="Imagen objetivo" 
+             style="width: 100%; height: auto; border-radius: 10px;">
+    </div>
+</div>
+
+<!-- Sección SERVICIOS -->
+<!-- Sección SERVICIOS -->
+<div style="padding: 40px 20px; background-color: #ffffff; color: #000;">
+    <!-- Título general -->
+    <h2 style="font-size: 2.5em; margin-bottom: 30px; text-align: left;">SERVICIOS</h2>
+
+    <!-- Columnas -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+
+    <!-- Columna 1 -->
+    <div style="flex: 1; min-width: 250px; max-width: 32%; padding: 10px; box-sizing: border-box; background-color: #fff; border-radius: 10px; margin-bottom: 20px;">
+        <img src="https://www.el19digital.com/files/articulos/209655.jpg" alt="Campaña" style="width:100%; height:auto; border-radius: 10px 10px 0 0;">
+        <h3 style="font-size: 1.8em; margin: 15px 0;">Implementacion</h3>
+        <p style="font-size: 1.5em; line-height: 1.6;">
+            Implementar una campaña de concientización ambiental en la colonia Villa Fontana I durante un mes, dirigida a todos los vecinos, utilizando carteles, redes sociales y reuniones informativas para sensibilizar sobre las consecuencias de la acumulación de basura.
+        </p>
+    </div>
+
+    <!-- Columna 2 -->
+    <div style="flex: 1; min-width: 250px; max-width: 32%; padding: 10px; box-sizing: border-box; background-color: #fff; border-radius: 10px; margin-bottom: 20px;">
+        <img src="https://cdn.milenio.com/uploads/media/2020/02/02/iniciativa-crear-conciencia-problematica-basura.jpg" alt="Jornadas" style="width:100%; height:auto; border-radius: 10px 10px 0 0;">
+        <h3 style="font-size: 1.8em; margin: 15px 0;">Organizar</h3>
+        <p style="font-size: 1.5em; line-height: 1.6;">
+            Organizar jornadas comunitarias de limpieza los fines de semana durante dos meses, en coordinación con la comunidad y autoridades locales, para limpiar al menos cinco terrenos o casas abandonadas por mes.
+        </p>
+    </div>
+
+    <!-- Columna 3 -->
+    <div style="flex: 1; min-width: 250px; max-width: 32%; padding: 10px; box-sizing: border-box; background-color: #fff; border-radius: 10px; margin-bottom: 20px;">
+        <img src="https://img.freepik.com/foto-gratis/gente-apilando-manos-juntas-parque_53876-63293.jpg" alt="Apoyo institucional" style="width:100%; height:auto; border-radius: 10px 10px 0 0;">
+        <h3 style="font-size: 1.8em; margin: 15px 0;">Gestionar</h3>
+        <p style="font-size: 1.5em; line-height: 1.6;">
+            Gestionar un apoyo institucional con dependencias municipales y organizaciones civiles antes de finalizar el segundo mes, para poder obtener herramientas, bolsas, contenedores y transporte para residuos, con el fin de facilitar las acciones del proyecto.
+        </p>
+    </div>
+</div>
+<!-- Sección SOBRE NOSOTROS -->
+<div style="padding: 40px 20px; background-color: white; display: flex; align-items: flex-start; flex-wrap: wrap; gap: 20px;">
+
+    <!-- Imagen a la izquierda -->
+    <div style="flex: 1; min-width: 300px;">
+        <img src="https://www.tlajomulco.gob.mx/sites/default/files/whatsapp_image_2025-05-15_at_2.37.00_pm.jpeg" 
+             alt="Sobre Nosotros" 
+             style="width: 100%; height: auto; border-radius: 10px;">
+    </div>
+
+    <!-- Texto a la derecha -->
+    <div style="flex: 1; min-width: 300px;">
+        <h2 style="font-size: 2.5em; margin-bottom: 20px; color: #000;">SOBRE NOSOTROS</h2>
+        <p style="font-size: 1.5em; line-height: 1.6; color: #333;">
+            Todo comenzó con una idea sencilla impulsada por amigos, para la ejecución cuento con el apoyo de mi familia y comunidad, 
+            que es importante no solo a nivel local, sino también estatal y nacional, ya que fomenta la participación ciudadana, 
+            el cuidado ambiental y la mejora del entorno en el que vivimos.
+            <br><br>
+            Mi idea es actuar desde la comunidad para transformar estos lugares en espacios seguros, limpios y útiles 
+            ya que beneficiará a mi comunidad y las demás comunidades querrán hacer lo mismo.
+        </p>
+          <!-- Botón azul -->
+        <button style="background-color: #007BFF; color: white; padding: 12px 24px; font-size: 1.1em; border: none; border-radius: 5px; cursor: pointer; margin-top: 15px;">
+            Comencemos
+        </button>
+    </div>
+</div>
+
+<!-- Sección OBJETIVO -->
+<div style="padding: 40px 20px; background-color: #ffffff;">
+    <h2 style="font-size: 2.5em; margin-bottom: 20px; color: #000; text-align: center;">Objetivo</h2>
+    <p style="font-size: 1.5em; line-height: 1.6; color: #333;">
+        Se pretende limpiar y recuperar terrenos y casas abandonadas que han acumulado basura. 
+        Esto se logrará mediante campañas de concientización, jornadas comunitarias de limpieza y colaboración con autoridades municipales. 
+        También se utilizarán redes sociales, carteles y pláticas vecinales para invitar a la participación.
+    </p>
+</div>
+
+<!-- Imagen a pantalla completa -->
+<div style="display: flex; justify-content: space-around; gap: 20px; padding: 20px;">
+    <!-- Cuadro 1 -->
+    <div style="flex: 1; background-color: #f0f0f0; font-size: 1.1em; text-align: center; padding: 20px; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_kv-RGR7gfAoWztkeUbKe8ajrxuyTlne6SaIMQlnzPPz447gBfmVxOOs444luRYnc1i4&usqp=CAU" 
+             alt="comillas" style="width: 100px; height: auto; margin-bottom: 10px;">
+        <p style="flex-grow: 1; margin: 0; display: flex; align-items: flex-start; justify-content: center; text-align: center;font-size: 1.8em;">
+            Se pretende limpiar y recuperar terrenos y casas abandonadas que han acumulado basura. Esto se logrará mediante campañas de concientización, jornadas comunitarias de limpieza y colaboración con autoridades municipales. También se utilizarán redes sociales, carteles y pláticas vecinales para invitar a la participación.
+        </p>
+    </div>
+
+    <!-- Cuadro 2 -->
+    <div style="flex: 1; background-color: #f0f0f0; font-size: 1.1em; text-align: center; padding: 20px; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_kv-RGR7gfAoWztkeUbKe8ajrxuyTlne6SaIMQlnzPPz447gBfmVxOOs444luRYnc1i4&usqp=CAU" 
+             alt="comillas" style="width: 100px; height: auto; margin-bottom: 10px;">
+        <p style="flex-grow: 1; margin: 0; display: flex; align-items: flex-start; justify-content: center; text-align: center;font-size: 1.8em;">
+            Se cuenta con el apoyo de la familia y algunos vecinos interesados. También se pueden conseguir recursos con instituciones municipales, asociaciones civiles o escuelas. Herramientas básicas (guantes, bolsas, palas) pueden conseguirse entre vecinos o donaciones.
+        </p>
+    </div>
+
+    <!-- Cuadro 3 -->
+    <div style="flex: 1; background-color: #f0f0f0; font-size: 1.1em; text-align: center; padding: 20px; aspect-ratio: 1 / 1; display: flex; flex-direction: column; align-items: center;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_kv-RGR7gfAoWztkeUbKe8ajrxuyTlne6SaIMQlnzPPz447gBfmVxOOs444luRYnc1i4&usqp=CAU" 
+             alt="comillas" style="width: 100px; height: auto; margin-bottom: 10px;">
+        <p style="flex-grow: 1; margin: 0; display: flex; align-items: flex-start; justify-content: center; text-align: center;font-size: 1.8em;">
+            Este proyecto tiene como finalidad fortalecer los lazos entre comunidad, fomentar la responsabilidad ciudadana y generar un impacto positivo que pueda replicarse en otras colonias. Si empezamos desde lo local, podemos llegar a cambiar más y llegar a un nivel más alto.
+        </p>
+    </div>
+</div>
+
+<!-- Sección de contacto -->
+<div id="contacto" style="padding: 40px 20px; background-color: #f0f0f0;">
+    <!-- Aquí va tu formulario de contacto -->
+
+
+  <!-- Sección de Contacto a pantalla completa -->
+<div style="display: flex; flex-wrap: wrap; height: 100vh; width: 100%; background-color: white;">
+
+    <!-- Formulario de contacto -->
+    <div style="flex: 1; min-width: 300px; max-width: 50%; background-color: #ffffff; padding: 50px; display: flex; flex-direction: column; justify-content: flex-start; border-radius: 10px; box-sizing: border-box; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <h2 style="font-size: 2.5em; margin-bottom: 30px; text-align: center; color: #007BFF;">Contáctanos</h2>
+        
+        <!-- Nombre -->
+        <label for="nombre" style="display:block; margin-bottom:5px; font-weight:bold;">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" style="width:100%; padding:12px; margin-bottom:20px; border-radius:5px; border:1px solid #ccc; font-size:1.1em;">
+
+        <!-- Correo electrónico -->
+        <label for="email" style="display:block; margin-bottom:5px; font-weight:bold;">Dirección Electrónica</label>
+        <input type="email" id="email" name="email" placeholder="Tu correo electrónico" style="width:100%; padding:12px; margin-bottom:20px; border-radius:5px; border:1px solid #ccc; font-size:1.1em;">
+
+        <!-- Mensaje -->
+        <label for="mensaje" style="display:block; margin-bottom:5px; font-weight:bold;">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje" style="width:100%; padding:12px; margin-bottom:30px; border-radius:5px; border:1px solid #ccc; font-size:1.1em;"></textarea>
+
+        <!-- Botón enviar -->
+        <button type="submit" style="width:100%; padding:18px; background-color:#007BFF; color:white; font-size:1.2em; border:none; border-radius:5px; cursor:pointer; transition: background 0.3s;"
+            onmouseover="this.style.backgroundColor='#0056b3'" onmouseout="this.style.backgroundColor='#007BFF'">
+            Enviar Formulario
+        </button>
+    </div>
+
+    <!-- Ubicación / Mapa -->
+    <div style="flex: 1; min-width: 300px; max-width: 50%; height: 100%; border-radius: 10px; overflow: hidden;">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3381.107194591023!2d-117.02698718486464!3d32.48848928105795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d9484b0c2bce15%3A0x1585767a3b3f2712!2sVilla%20Fontana%20I%2C%20Tijuana%2C%20B.C.!5e0!3m2!1ses-419!2smx!4v1700000000001!5m2!1ses-419!2smx" 
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+</div>
+</div>
+
+
+<script>
+    // Selecciona todos los botones del menú
+    const menuItems = document.querySelectorAll("div[style*='cursor: pointer']");
+    menuItems.forEach(item => {
+        item.addEventListener("click", () => {
+            menuItems.forEach(btn => btn.style.border = "2px solid transparent"); // Quita borde
+            item.style.border = "2px solid white"; // Pone borde al seleccionado
+        });
+    });
+</script>
+
+</body>
+</html>
